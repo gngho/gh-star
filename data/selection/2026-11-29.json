@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:08:57.830269Z",
+  "primary": {
+    "full_name": "BaaRai/ARTEX",
+    "score": 0.998863,
+    "reason": "score=0.999, Δ1d=+1052(snapshot), Δ7d=+9517, recency=1.00, topic=1.00",
+    "flags": [],
+    "repo": {
+      "full_name": "BaaRai/ARTEX",
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "stars": 24947,
+      "forks": 9187,
+      "open_issues": 57,
+      "archived": false,
+      "fork": false,
+      "license_spdx": "AGPL-3.0",
+      "created_at": "2026-10-08T21:14:39Z",
+      "pushed_at": "2026-11-28T23:19:18Z",
+      "html_url": "https://github.com/BaaRai/ARTEX"
+    }
+  },
+  "backups": [
+    {
+      "full_name": "OpenMontageInc/OpenMontage",
+      "score": 0.964227,
+      "reason": "score=0.964, Δ1d=+228(snapshot), Δ7d=+1943, recency=0.93, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "OpenMontageInc/OpenMontage",
+        "owner": "OpenMontageInc",
+        "name": "OpenMontage",
+        "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai",
+          "claude",
+          "copilot",
+          "cursor",
+          "elevenlabs",
+          "ffmpeg",
+          "flux",
+          "image-generation",
+          "open-source",
+          "openai",
+          "python",
+          "remotion",
+          "stable-diffusion",
+          "text-to-speech",
+          "text-to-video",
+          "video-generation",
+          "video-production"
+        ],
+        "stars": 84153,
+        "forks": 11481,
+        "open_issues": 362,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "AGPL-3.0",
+        "created_at": "2026-03-29T15:23:22Z",
+        "pushed_at": "2026-11-16T06:55:27Z",
+        "html_url": "https://github.com/OpenMontageInc/OpenMontage"
+      }
+    },
+    {
+      "full_name": "phone-harness/phone-harness",
+      "score": 0.961522,
+      "reason": "score=0.962, Δ1d=+211(trending), Δ7d=+902, recency=1.00, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "phone-harness/phone-harness",
+        "owner": "phone-harness",
+        "name": "phone-harness",
+        "description": "let your agent control your phone",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "automation",
+          "developer-tools",
+          "mobile-ai",
+          "mobile-development"
+        ],
+        "stars": 6375,
+        "forks": 674,
+        "open_issues": 115,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "MIT",
+        "created_at": "2026-08-07T22:28:53Z",
+        "pushed_at": "2026-11-28T23:56:51Z",
+        "html_url": "https://github.com/phone-harness/phone-harness"
+      }
+    }
+  ],
+  "validation_calls": 3,
+  "rejected": [
+    {
+      "full_name": "hypit-ai/hypit",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "mnfst/awesome-free-llm-apis",
+      "rule": "excluded_topic"
+    }
+  ]
+}
