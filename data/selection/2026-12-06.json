@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:23:34.681654Z",
+  "primary": {
+    "full_name": "BaaRai/ARTEX",
+    "score": 0.995292,
+    "reason": "score=0.995, Δ1d=+590(snapshot), Δ7d=+8081, recency=1.00, topic=1.00",
+    "flags": [],
+    "repo": {
+      "full_name": "BaaRai/ARTEX",
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "stars": 33028,
+      "forks": 11862,
+      "open_issues": 121,
+      "archived": false,
+      "fork": false,
+      "license_spdx": "AGPL-3.0",
+      "created_at": "2026-10-08T21:14:39Z",
+      "pushed_at": "2026-12-06T01:15:57Z",
+      "html_url": "https://github.com/BaaRai/ARTEX"
+    }
+  },
+  "backups": [
+    {
+      "full_name": "OpenMontageInc/OpenMontage",
+      "score": 0.961839,
+      "reason": "score=0.962, Δ1d=+166(snapshot), Δ7d=+1629, recency=0.92, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "OpenMontageInc/OpenMontage",
+        "owner": "OpenMontageInc",
+        "name": "OpenMontage",
+        "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai",
+          "claude",
+          "copilot",
+          "cursor",
+          "elevenlabs",
+          "ffmpeg",
+          "flux",
+          "image-generation",
+          "open-source",
+          "openai",
+          "python",
+          "remotion",
+          "stable-diffusion",
+          "text-to-speech",
+          "text-to-video",
+          "video-generation",
+          "video-production"
+        ],
+        "stars": 85782,
+        "forks": 11752,
+        "open_issues": 383,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "AGPL-3.0",
+        "created_at": "2026-03-29T15:23:22Z",
+        "pushed_at": "2026-12-01T18:05:51Z",
+        "html_url": "https://github.com/OpenMontageInc/OpenMontage"
+      }
+    },
+    {
+      "full_name": "JuliusBrussee/caveman",
+      "score": 0.958647,
+      "reason": "score=0.959, Δ1d=+154(snapshot), Δ7d=+1537, recency=0.93, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "JuliusBrussee/caveman",
+        "owner": "JuliusBrussee",
+        "name": "caveman",
+        "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+        "language": "Go",
+        "topics": [
+          "ai",
+          "anthropic",
+          "caveman",
+          "claude",
+          "claude-code",
+          "llm",
+          "meme",
+          "prompt-engineering",
+          "skill",
+          "tokens"
+        ],
+        "stars": 125122,
+        "forks": 7339,
+        "open_issues": 142,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "Apache-2.0",
+        "created_at": "2026-04-04T10:03:00Z",
+        "pushed_at": "2026-12-05T04:52:23Z",
+        "html_url": "https://github.com/JuliusBrussee/caveman"
+      }
+    }
+  ],
+  "validation_calls": 3,
+  "rejected": [
+    {
+      "full_name": "hypit-ai/hypit",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "mnfst/awesome-free-llm-apis",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "Tencent/WeKnora",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "p-e-w/heretic",
+      "rule": "archived"
+    }
+  ]
+}
