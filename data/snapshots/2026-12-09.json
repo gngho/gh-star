@@ -1,0 +1,2573 @@
+{
+  "captured_at": "2026-12-09T12:11:17.284036Z",
+  "repos": {
+    "morluto/rea": {
+      "stars": 494246,
+      "forks": 119063
+    },
+    "openclaw/openclaw": {
+      "stars": 395910,
+      "forks": 83132
+    },
+    "obra/superpowers": {
+      "stars": 335249,
+      "forks": 29937
+    },
+    "affaan-m/ECC": {
+      "stars": 319862,
+      "forks": 46844
+    },
+    "NousResearch/hermes-agent": {
+      "stars": 269521,
+      "forks": 61517
+    },
+    "firecrawl/firecrawl": {
+      "stars": 218532,
+      "forks": 11532
+    },
+    "n8n-io/n8n": {
+      "stars": 213614,
+      "forks": 61788
+    },
+    "tensorflow/tensorflow": {
+      "stars": 201464,
+      "forks": 77329
+    },
+    "ollama/ollama": {
+      "stars": 189703,
+      "forks": 19491
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "stars": 188385,
+      "forks": 45815
+    },
+    "f/prompts.chat": {
+      "stars": 179625,
+      "forks": 22819
+    },
+    "huggingface/transformers": {
+      "stars": 169799,
+      "forks": 35447
+    },
+    "langgenius/dify": {
+      "stars": 162728,
+      "forks": 25727
+    },
+    "open-webui/open-webui": {
+      "stars": 160602,
+      "forks": 23298
+    },
+    "Snailclimb/JavaGuide": {
+      "stars": 159833,
+      "forks": 46070
+    },
+    "Graphify-Labs/graphify": {
+      "stars": 158882,
+      "forks": 15302
+    },
+    "github/spec-kit": {
+      "stars": 154702,
+      "forks": 13892
+    },
+    "Comfy-Org/ComfyUI": {
+      "stars": 150617,
+      "forks": 18054
+    },
+    "langchain-ai/langchain": {
+      "stars": 150584,
+      "forks": 25264
+    },
+    "harry0703/MoneyPrinterTurbo": {
+      "stars": 148496,
+      "forks": 24012
+    },
+    "shadcn-ui/ui": {
+      "stars": 130326,
+      "forks": 11544
+    },
+    "TauricResearch/TradingAgents": {
+      "stars": 125877,
+      "forks": 24059
+    },
+    "JuliusBrussee/caveman": {
+      "stars": 125737,
+      "forks": 7380
+    },
+    "microsoft/generative-ai-for-beginners": {
+      "stars": 125120,
+      "forks": 67654
+    },
+    "debpalash/VoiceStudio": {
+      "stars": 124959,
+      "forks": 14044
+    },
+    "pbakaus/impeccable": {
+      "stars": 124345,
+      "forks": 7572
+    },
+    "browser-use/browser-use": {
+      "stars": 123115,
+      "forks": 13798
+    },
+    "thedotmack/claude-mem": {
+      "stars": 122305,
+      "forks": 10682
+    },
+    "paperclipai/paperclip": {
+      "stars": 120630,
+      "forks": 20149
+    },
+    "supabase/supabase": {
+      "stars": 116030,
+      "forks": 15150
+    },
+    "google-gemini/gemini-cli": {
+      "stars": 109811,
+      "forks": 15130
+    },
+    "rasbt/LLMs-from-scratch": {
+      "stars": 109751,
+      "forks": 16962
+    },
+    "D4Vinci/Scrapling": {
+      "stars": 108644,
+      "forks": 11441
+    },
+    "tt-a1i/archify": {
+      "stars": 106583,
+      "forks": 7387
+    },
+    "pytorch/pytorch": {
+      "stars": 106068,
+      "forks": 30729
+    },
+    "hacksider/Deep-Live-Cam": {
+      "stars": 99389,
+      "forks": 14553
+    },
+    "punkpeye/awesome-mcp-servers": {
+      "stars": 98976,
+      "forks": 22121
+    },
+    "vllm-project/vllm": {
+      "stars": 98551,
+      "forks": 25945
+    },
+    "heygen-com/hyperframes": {
+      "stars": 97775,
+      "forks": 9341
+    },
+    "Ebony-Vinyl/dsh-our-free-model": {
+      "stars": 96321,
+      "forks": 2764
+    },
+    "infiniflow/ragflow": {
+      "stars": 95356,
+      "forks": 11571
+    },
+    "OpenHands/OpenHands": {
+      "stars": 95205,
+      "forks": 12786
+    },
+    "pingdotgg/t3code": {
+      "stars": 94131,
+      "forks": 16080
+    },
+    "microsoft/ML-For-Beginners": {
+      "stars": 92696,
+      "forks": 23054
+    },
+    "koala73/worldmonitor": {
+      "stars": 91727,
+      "forks": 14344
+    },
+    "datawhalechina/hello-agents": {
+      "stars": 89530,
+      "forks": 11178
+    },
+    "rtk-ai/rtk": {
+      "stars": 89255,
+      "forks": 5782
+    },
+    "unclecode/crawl4ai": {
+      "stars": 88676,
+      "forks": 9264
+    },
+    "lobehub/lobehub": {
+      "stars": 86557,
+      "forks": 16421
+    },
+    "OpenMontageInc/OpenMontage": {
+      "stars": 86542,
+      "forks": 11852
+    },
+    "bytedance/deer-flow": {
+      "stars": 86298,
+      "forks": 12213
+    },
+    "Developer-Y/cs-video-courses": {
+      "stars": 85152,
+      "forks": 11682
+    },
+    "rohitg00/ai-engineering-from-scratch": {
+      "stars": 82746,
+      "forks": 14921
+    },
+    "unslothai/unsloth": {
+      "stars": 82679,
+      "forks": 7957
+    },
+    "netdata/netdata": {
+      "stars": 81845,
+      "forks": 6767
+    },
+    "headroomlabs-ai/headroom": {
+      "stars": 81781,
+      "forks": 6459
+    },
+    "tesseract-ocr/tesseract": {
+      "stars": 77841,
+      "forks": 10943
+    },
+    "ZhuLinsen/daily_stock_analysis": {
+      "stars": 77010,
+      "forks": 59820
+    },
+    "Fission-AI/OpenSpec": {
+      "stars": 76745,
+      "forks": 5270
+    },
+    "hiyouga/LlamaFactory": {
+      "stars": 76470,
+      "forks": 9434
+    },
+    "openbq-org/OpenBB": {
+      "stars": 76188,
+      "forks": 7979
+    },
+    "ai-job-search-dev/ai-job-search": {
+      "stars": 75179,
+      "forks": 23862
+    },
+    "asgeirtj/system_prompts_leaks": {
+      "stars": 74312,
+      "forks": 12213
+    },
+    "docling-project/docling": {
+      "stars": 71707,
+      "forks": 5575
+    },
+    "microsoft/AI-For-Beginners": {
+      "stars": 71697,
+      "forks": 14024
+    },
+    "code-yeongyu/oh-my-openagent": {
+      "stars": 71404,
+      "forks": 5873
+    },
+    "mem0ai/mem0": {
+      "stars": 70260,
+      "forks": 8390
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "stars": 69779,
+      "forks": 6913
+    },
+    "Mintplex-Labs/anything-llm": {
+      "stars": 69027,
+      "forks": 7838
+    },
+    "scikit-learn/scikit-learn": {
+      "stars": 68544,
+      "forks": 27785
+    },
+    "upstash/context7": {
+      "stars": 66159,
+      "forks": 3333
+    },
+    "BerriAI/litellm": {
+      "stars": 64811,
+      "forks": 13931
+    },
+    "keras-team/keras": {
+      "stars": 64477,
+      "forks": 19820
+    },
+    "sansan0/TrendRadar": {
+      "stars": 64236,
+      "forks": 24977
+    },
+    "ultralytics/ultralytics": {
+      "stars": 64121,
+      "forks": 12095
+    },
+    "jamiepine/voicebox": {
+      "stars": 62272,
+      "forks": 7912
+    },
+    "crewAIInc/crewAI": {
+      "stars": 61650,
+      "forks": 9444
+    },
+    "bojieli/ai-agent-book": {
+      "stars": 61151,
+      "forks": 7210
+    },
+    "MemPalace/mempalace": {
+      "stars": 60888,
+      "forks": 7689
+    },
+    "meilisearch/meilisearch": {
+      "stars": 60177,
+      "forks": 2824
+    },
+    "hesreallyhim/awesome-claude-code": {
+      "stars": 59708,
+      "forks": 5063
+    },
+    "alibaba/open-code-review": {
+      "stars": 59033,
+      "forks": 4666
+    },
+    "zylon-ai/private-gpt": {
+      "stars": 57672,
+      "forks": 7632
+    },
+    "aaif-goose/goose": {
+      "stars": 57470,
+      "forks": 6774
+    },
+    "bmad-code-org/BMAD-METHOD": {
+      "stars": 56400,
+      "forks": 6244
+    },
+    "herdrdev/herdr": {
+      "stars": 54938,
+      "forks": 4434
+    },
+    "CherryHQ/cherry-studio": {
+      "stars": 54271,
+      "forks": 5351
+    },
+    "upscayl/upscayl": {
+      "stars": 54067,
+      "forks": 2891
+    },
+    "run-llama/llama_index": {
+      "stars": 53207,
+      "forks": 8767
+    },
+    "dbeaver/dbeaver": {
+      "stars": 52660,
+      "forks": 4485
+    },
+    "roboflow/supervision": {
+      "stars": 51976,
+      "forks": 5034
+    },
+    "ClickHouse/ClickHouse": {
+      "stars": 51486,
+      "forks": 9399
+    },
+    "microsoft/qlib": {
+      "stars": 50939,
+      "forks": 8042
+    },
+    "mudler/LocalAI": {
+      "stars": 50768,
+      "forks": 4683
+    },
+    "huginn/huginn": {
+      "stars": 50748,
+      "forks": 4383
+    },
+    "JuliaLang/julia": {
+      "stars": 49331,
+      "forks": 5977
+    },
+    "paperless-ngx/paperless-ngx": {
+      "stars": 49092,
+      "forks": 3504
+    },
+    "jeecgboot/JeecgBoot": {
+      "stars": 48762,
+      "forks": 16221
+    },
+    "zhayujie/CowAgent": {
+      "stars": 48290,
+      "forks": 10459
+    },
+    "AstrBotDevs/AstrBot": {
+      "stars": 48186,
+      "forks": 3776
+    },
+    "LibreChat-AI/LibreChat": {
+      "stars": 48018,
+      "forks": 9901
+    },
+    "apache/airflow": {
+      "stars": 47882,
+      "forks": 18533
+    },
+    "ifixai-ai/iFixAi": {
+      "stars": 47518,
+      "forks": 1838
+    },
+    "yetone/magpie": {
+      "stars": 47154,
+      "forks": 4388
+    },
+    "milvus-io/milvus": {
+      "stars": 46837,
+      "forks": 4363
+    },
+    "streamlit/streamlit": {
+      "stars": 46708,
+      "forks": 4479
+    },
+    "p-e-w/heretic": {
+      "stars": 46510,
+      "forks": 9304
+    },
+    "reactive-resume/reactive-resume": {
+      "stars": 46491,
+      "forks": 5010
+    },
+    "langchain-ai/langgraph": {
+      "stars": 46043,
+      "forks": 7992
+    },
+    "danielmiessler/Fabric": {
+      "stars": 44887,
+      "forks": 4403
+    },
+    "ray-project/ray": {
+      "stars": 44493,
+      "forks": 8376
+    },
+    "gradio-app/gradio": {
+      "stars": 44269,
+      "forks": 3712
+    },
+    "lyogavin/airllm": {
+      "stars": 44096,
+      "forks": 4568
+    },
+    "agno-agi/agno": {
+      "stars": 43437,
+      "forks": 6424
+    },
+    "linshenkx/prompt-optimizer": {
+      "stars": 43413,
+      "forks": 4863
+    },
+    "deepspeedai/DeepSpeed": {
+      "stars": 43408,
+      "forks": 5115
+    },
+    "storytold/artcraft": {
+      "stars": 43344,
+      "forks": 6621
+    },
+    "tinyhumansai/openhuman": {
+      "stars": 43096,
+      "forks": 4250
+    },
+    "github/awesome-copilot": {
+      "stars": 41970,
+      "forks": 5528
+    },
+    "hpcaitech/ColossalAI": {
+      "stars": 41428,
+      "forks": 4483
+    },
+    "ccch1mneyyy/dsh-Go": {
+      "stars": 41367,
+      "forks": 1969
+    },
+    "codewhale-hq/Codewhale": {
+      "stars": 41234,
+      "forks": 3587
+    },
+    "datalab-to/marker": {
+      "stars": 41222,
+      "forks": 2993
+    },
+    "HKUDS/LightRAG": {
+      "stars": 41087,
+      "forks": 5881
+    },
+    "VectifyAI/PageIndex": {
+      "stars": 40942,
+      "forks": 3513
+    },
+    "JCodesMore/ai-website-cloner-template": {
+      "stars": 40924,
+      "forks": 6060
+    },
+    "pingcap/tidb": {
+      "stars": 40827,
+      "forks": 6331
+    },
+    "can1357/oh-my-pi": {
+      "stars": 40814,
+      "forks": 4800
+    },
+    "photoprism/photoprism": {
+      "stars": 40527,
+      "forks": 2350
+    },
+    "virgiliojr94/book-to-skill": {
+      "stars": 40050,
+      "forks": 4297
+    },
+    "HKUDS/Vibe-Trading": {
+      "stars": 39871,
+      "forks": 6490
+    },
+    "AlexsJones/llmfit": {
+      "stars": 39697,
+      "forks": 2588
+    },
+    "google-research/google-research": {
+      "stars": 39688,
+      "forks": 8552
+    },
+    "The-Vibe-Company/quivr": {
+      "stars": 39683,
+      "forks": 3722
+    },
+    "sgl-project/sglang": {
+      "stars": 39614,
+      "forks": 11351
+    },
+    "google/langextract": {
+      "stars": 39532,
+      "forks": 2788
+    },
+    "RSSNext/Folo": {
+      "stars": 39465,
+      "forks": 2172
+    },
+    "CopilotKit/CopilotKit": {
+      "stars": 39210,
+      "forks": 4891
+    },
+    "Tencent/WeKnora": {
+      "stars": 39192,
+      "forks": 5577
+    },
+    "Dokploy/dokploy": {
+      "stars": 38976,
+      "forks": 3244
+    },
+    "agentscope-ai/QwenPaw": {
+      "stars": 38623,
+      "forks": 3354
+    },
+    "ItzCrazyKns/Vane": {
+      "stars": 38468,
+      "forks": 4337
+    },
+    "langfuse/langfuse": {
+      "stars": 38401,
+      "forks": 4425
+    },
+    "blakeblackshear/frigate": {
+      "stars": 38352,
+      "forks": 3991
+    },
+    "google-ai-edge/mediapipe": {
+      "stars": 38083,
+      "forks": 6269
+    },
+    "ahujasid/mcp-for-blender": {
+      "stars": 38017,
+      "forks": 3514
+    },
+    "alibaba/arthas": {
+      "stars": 37654,
+      "forks": 7644
+    },
+    "1Panel-dev/1Panel": {
+      "stars": 37619,
+      "forks": 3432
+    },
+    "DayuanJiang/next-ai-draw-io": {
+      "stars": 37465,
+      "forks": 3863
+    },
+    "agentscope-ai/agentscope": {
+      "stars": 37360,
+      "forks": 4022
+    },
+    "microsoft/graphrag": {
+      "stars": 36983,
+      "forks": 3923
+    },
+    "continuedev/continue": {
+      "stars": 36641,
+      "forks": 5619
+    },
+    "qdrant/qdrant": {
+      "stars": 35947,
+      "forks": 2900
+    },
+    "BaaRai/ARTEX": {
+      "stars": 35278,
+      "forks": 12758
+    },
+    "AgriciDaniel/claude-seo": {
+      "stars": 35232,
+      "forks": 4515
+    },
+    "trycua/cua": {
+      "stars": 35214,
+      "forks": 2643
+    },
+    "TheAlgorithms/C-Plus-Plus": {
+      "stars": 34958,
+      "forks": 7932
+    },
+    "Twigpine/openclaude": {
+      "stars": 34700,
+      "forks": 9129
+    },
+    "topoteretes/cognee": {
+      "stars": 33902,
+      "forks": 3614
+    },
+    "iOfficeAI/OfficeCLI": {
+      "stars": 33863,
+      "forks": 2325
+    },
+    "lutzroeder/netron": {
+      "stars": 33775,
+      "forks": 3202
+    },
+    "onyx-dot-app/onyx": {
+      "stars": 33729,
+      "forks": 4804
+    },
+    "zeroclaw-labs/zeroclaw": {
+      "stars": 33721,
+      "forks": 5081
+    },
+    "alibaba/nacos": {
+      "stars": 33565,
+      "forks": 13284
+    },
+    "Zackriya-Solutions/meetily": {
+      "stars": 33385,
+      "forks": 3736
+    },
+    "decolua/9router": {
+      "stars": 33292,
+      "forks": 6539
+    },
+    "hypit-ai/hypit": {
+      "stars": 32923,
+      "forks": 3889
+    },
+    "t8y2/dbx": {
+      "stars": 32794,
+      "forks": 3015
+    },
+    "nautechsystems/nautilus_trader": {
+      "stars": 32169,
+      "forks": 4440
+    },
+    "jumpserver/jumpserver": {
+      "stars": 32109,
+      "forks": 5842
+    },
+    "oraios/serena": {
+      "stars": 32081,
+      "forks": 2204
+    },
+    "langchain-ai/deepagents": {
+      "stars": 31885,
+      "forks": 4525
+    },
+    "gitleaks/gitleaks": {
+      "stars": 31679,
+      "forks": 2470
+    },
+    "ComposioHQ/composio": {
+      "stars": 31520,
+      "forks": 5026
+    },
+    "Lightning-AI/pytorch-lightning": {
+      "stars": 31506,
+      "forks": 3900
+    },
+    "TencentCloud/TencentDB-Agent-Memory": {
+      "stars": 31422,
+      "forks": 3086
+    },
+    "e2b-dev/awesome-ai-agents": {
+      "stars": 31258,
+      "forks": 4005
+    },
+    "QwenLM/qwen-code": {
+      "stars": 31237,
+      "forks": 3619
+    },
+    "openai/openai-agents-python": {
+      "stars": 31126,
+      "forks": 5199
+    },
+    "assafelovic/gpt-researcher": {
+      "stars": 31118,
+      "forks": 4311
+    },
+    "facefusion/facefusion": {
+      "stars": 31018,
+      "forks": 5078
+    },
+    "rohitg00/agentmemory": {
+      "stars": 30839,
+      "forks": 2756
+    },
+    "opendataloader-project/opendataloader-pdf": {
+      "stars": 30440,
+      "forks": 2897
+    },
+    "harvard-edge/cs249r_book": {
+      "stars": 30429,
+      "forks": 3744
+    },
+    "academic/awesome-datascience": {
+      "stars": 30400,
+      "forks": 6718
+    },
+    "simstudioai/sim": {
+      "stars": 30285,
+      "forks": 3946
+    },
+    "modular/modular": {
+      "stars": 30267,
+      "forks": 3275
+    },
+    "labring/FastGPT": {
+      "stars": 30176,
+      "forks": 7393
+    },
+    "mastra-ai/mastra": {
+      "stars": 30103,
+      "forks": 3200
+    },
+    "guillaumemeyer/watermarks-remover": {
+      "stars": 30046,
+      "forks": 3324
+    },
+    "chroma-core/chroma": {
+      "stars": 29854,
+      "forks": 2655
+    },
+    "alibaba/page-agent": {
+      "stars": 29801,
+      "forks": 2662
+    },
+    "yamadashy/repomix": {
+      "stars": 29759,
+      "forks": 1688
+    },
+    "srbhr/Resume-Matcher": {
+      "stars": 29549,
+      "forks": 5174
+    },
+    "charmbracelet/crush": {
+      "stars": 29313,
+      "forks": 2436
+    },
+    "mlflow/mlflow": {
+      "stars": 29158,
+      "forks": 6734
+    },
+    "dmlc/xgboost": {
+      "stars": 29071,
+      "forks": 9012
+    },
+    "BloopAI/vibe-kanban": {
+      "stars": 28955,
+      "forks": 3088
+    },
+    "microsoft/semantic-kernel": {
+      "stars": 28862,
+      "forks": 4912
+    },
+    "eyaltoledano/claude-task-master": {
+      "stars": 28612,
+      "forks": 2640
+    },
+    "vercel/ai": {
+      "stars": 28464,
+      "forks": 5875
+    },
+    "OtterMind/Chat2DB": {
+      "stars": 28395,
+      "forks": 3045
+    },
+    "fastai/fastai": {
+      "stars": 28287,
+      "forks": 7626
+    },
+    "Kilo-Org/kilocode": {
+      "stars": 28261,
+      "forks": 3448
+    },
+    "onlook-dev/onlook": {
+      "stars": 28247,
+      "forks": 2236
+    },
+    "promptfoo/promptfoo": {
+      "stars": 28180,
+      "forks": 2975
+    },
+    "Fosowl/agenticSeek": {
+      "stars": 27730,
+      "forks": 3127
+    },
+    "deepset-ai/haystack": {
+      "stars": 27190,
+      "forks": 3560
+    },
+    "google/elephant-goldfish-model": {
+      "stars": 26315,
+      "forks": 1950
+    },
+    "browserbase/stagehand": {
+      "stars": 26298,
+      "forks": 1862
+    },
+    "go-kratos/kratos": {
+      "stars": 26053,
+      "forks": 4170
+    },
+    "shap/shap": {
+      "stars": 25914,
+      "forks": 3827
+    },
+    "toon-format/toon": {
+      "stars": 25704,
+      "forks": 1128
+    },
+    "jundot/omlx": {
+      "stars": 25225,
+      "forks": 2606
+    },
+    "datawhalechina/llm-cookbook": {
+      "stars": 24994,
+      "forks": 3001
+    },
+    "plotly/dash": {
+      "stars": 24528,
+      "forks": 2372
+    },
+    "PaddlePaddle/Paddle": {
+      "stars": 24155,
+      "forks": 6031
+    },
+    "coleam00/Archon": {
+      "stars": 24092,
+      "forks": 3542
+    },
+    "marimo-team/marimo": {
+      "stars": 23991,
+      "forks": 1457
+    },
+    "lukasmasuch/best-of-ml-python": {
+      "stars": 23894,
+      "forks": 3150
+    },
+    "serengil/deepface": {
+      "stars": 23782,
+      "forks": 3229
+    },
+    "steipete/CodexBar": {
+      "stars": 23659,
+      "forks": 2312
+    },
+    "Skyvern-AI/skyvern": {
+      "stars": 23650,
+      "forks": 2276
+    },
+    "comet-ml/opik": {
+      "stars": 23594,
+      "forks": 2021
+    },
+    "conwnet/github1s": {
+      "stars": 23310,
+      "forks": 907
+    },
+    "1Panel-dev/MaxKB": {
+      "stars": 23287,
+      "forks": 3246
+    },
+    "spmallick/learnopencv": {
+      "stars": 23282,
+      "forks": 11620
+    },
+    "vectordotdev/vector": {
+      "stars": 23154,
+      "forks": 2453
+    },
+    "screenpipe/screenpipe": {
+      "stars": 22719,
+      "forks": 2338
+    },
+    "docmost/docmost": {
+      "stars": 22620,
+      "forks": 1740
+    },
+    "google/adk-python": {
+      "stars": 22607,
+      "forks": 4540
+    },
+    "jnMetaCode/agency-agents-zh": {
+      "stars": 22603,
+      "forks": 3610
+    },
+    "dyad-sh/dyad": {
+      "stars": 22561,
+      "forks": 2871
+    },
+    "1jehuang/jcode": {
+      "stars": 22416,
+      "forks": 2652
+    },
+    "stefan-jansen/machine-learning-for-trading": {
+      "stars": 22307,
+      "forks": 5867
+    },
+    "huggingface/datasets": {
+      "stars": 22233,
+      "forks": 3738
+    },
+    "recommenders-team/recommenders": {
+      "stars": 22028,
+      "forks": 3334
+    },
+    "huggingface/peft": {
+      "stars": 21973,
+      "forks": 2724
+    },
+    "Usagi-org/ai-goofish-monitor": {
+      "stars": 21914,
+      "forks": 3485
+    },
+    "thesysdev/openui": {
+      "stars": 21905,
+      "forks": 1716
+    },
+    "onnx/onnx": {
+      "stars": 21828,
+      "forks": 4121
+    },
+    "eclipse-theia/theia": {
+      "stars": 21814,
+      "forks": 2961
+    },
+    "AI4Finance-Foundation/FinGPT": {
+      "stars": 21784,
+      "forks": 3083
+    },
+    "pydantic/pydantic-ai": {
+      "stars": 21614,
+      "forks": 3421
+    },
+    "cube-js/cube": {
+      "stars": 21362,
+      "forks": 2218
+    },
+    "jlcodes99/cockpit-tools": {
+      "stars": 21216,
+      "forks": 1951
+    },
+    "qax-os/excelize": {
+      "stars": 21171,
+      "forks": 2009
+    },
+    "EthicalML/awesome-production-machine-learning": {
+      "stars": 21147,
+      "forks": 2627
+    },
+    "SWE-agent/SWE-agent": {
+      "stars": 20951,
+      "forks": 2296
+    },
+    "kortix-ai/CompanyOS": {
+      "stars": 20880,
+      "forks": 3486
+    },
+    "wanshuiyin/Auto-claude-code-research-in-sleep": {
+      "stars": 20634,
+      "forks": 1638
+    },
+    "datawhalechina/easy-vibe": {
+      "stars": 20618,
+      "forks": 1986
+    },
+    "eosphoros-ai/DB-GPT": {
+      "stars": 20395,
+      "forks": 3047
+    },
+    "langbot-app/LangBot": {
+      "stars": 20275,
+      "forks": 1923
+    },
+    "camel-ai/owl": {
+      "stars": 20201,
+      "forks": 2284
+    },
+    "dailydotdev/daily": {
+      "stars": 20179,
+      "forks": 579
+    },
+    "dataelement/dsh-desktop": {
+      "stars": 20089,
+      "forks": 715
+    },
+    "agent0ai/agent-zero": {
+      "stars": 20087,
+      "forks": 3916
+    },
+    "apify/apify-mcp-server": {
+      "stars": 19989,
+      "forks": 528
+    },
+    "elizaOS/eliza": {
+      "stars": 19965,
+      "forks": 5918
+    },
+    "rocketride-org/rocketride-server": {
+      "stars": 19900,
+      "forks": 8594
+    },
+    "stas00/ml-engineering": {
+      "stars": 19839,
+      "forks": 1323
+    },
+    "nesquena/hermes-webui": {
+      "stars": 19777,
+      "forks": 2894
+    },
+    "a2ui-project/a2ui": {
+      "stars": 19588,
+      "forks": 1566
+    },
+    "ahmedkhaleel2004/gitdiagram": {
+      "stars": 19480,
+      "forks": 1477
+    },
+    "browser-use/browser-harness": {
+      "stars": 19429,
+      "forks": 1932
+    },
+    "nexu-io/openmotion": {
+      "stars": 19329,
+      "forks": 1921
+    },
+    "keon/awesome-nlp": {
+      "stars": 19207,
+      "forks": 2895
+    },
+    "amark/gun": {
+      "stars": 19174,
+      "forks": 1249
+    },
+    "lightgbm-org/LightGBM": {
+      "stars": 19062,
+      "forks": 4128
+    },
+    "microsoft/agent-lightning": {
+      "stars": 19060,
+      "forks": 1739
+    },
+    "iii-hq/iii": {
+      "stars": 18990,
+      "forks": 1278
+    },
+    "lidge-jun/opencodex": {
+      "stars": 18935,
+      "forks": 1540
+    },
+    "google/magika": {
+      "stars": 18916,
+      "forks": 1193
+    },
+    "AsyncFuncAI/deepwiki-open": {
+      "stars": 18578,
+      "forks": 2045
+    },
+    "Canner/WrenAI": {
+      "stars": 18510,
+      "forks": 2141
+    },
+    "teambit/bit": {
+      "stars": 18509,
+      "forks": 960
+    },
+    "xming521/WeClone": {
+      "stars": 18467,
+      "forks": 1545
+    },
+    "arc53/DocsGPT": {
+      "stars": 18411,
+      "forks": 2290
+    },
+    "rowboatlabs/rowboat": {
+      "stars": 18361,
+      "forks": 1845
+    },
+    "Tracer-Cloud/opensre": {
+      "stars": 18351,
+      "forks": 2335
+    },
+    "opensandbox-group/OpenSandbox": {
+      "stars": 18277,
+      "forks": 1801
+    },
+    "camel-ai/camel": {
+      "stars": 18100,
+      "forks": 2170
+    },
+    "pytorch/vision": {
+      "stars": 18063,
+      "forks": 7310
+    },
+    "GoogleCloudPlatform/generative-ai": {
+      "stars": 18054,
+      "forks": 4543
+    },
+    "leon-ai/leon": {
+      "stars": 17769,
+      "forks": 1496
+    },
+    "pipecat-ai/pipecat": {
+      "stars": 17682,
+      "forks": 3298
+    },
+    "xbtlin/ai-berkshire": {
+      "stars": 17399,
+      "forks": 2560
+    },
+    "ParadevAI/Paradev": {
+      "stars": 17325,
+      "forks": 1563
+    },
+    "Arindam200/awesome-ai-apps": {
+      "stars": 17298,
+      "forks": 1964
+    },
+    "xx025/carrot": {
+      "stars": 17256,
+      "forks": 1445
+    },
+    "googleapis/mcp-toolbox": {
+      "stars": 17176,
+      "forks": 1845
+    },
+    "argoproj/argo-workflows": {
+      "stars": 17149,
+      "forks": 3763
+    },
+    "The-PR-Agent/pr-agent": {
+      "stars": 16976,
+      "forks": 2291
+    },
+    "triggerdotdev/trigger.dev": {
+      "stars": 16925,
+      "forks": 1570
+    },
+    "datawhalechina/leedl-tutorial": {
+      "stars": 16896,
+      "forks": 3105
+    },
+    "alibaba/MNN": {
+      "stars": 16749,
+      "forks": 2569
+    },
+    "udecode/plate": {
+      "stars": 16746,
+      "forks": 1000
+    },
+    "wasp-lang/open-saas": {
+      "stars": 16567,
+      "forks": 2002
+    },
+    "yc-software/qm": {
+      "stars": 16558,
+      "forks": 2048
+    },
+    "ggml-org/ggml": {
+      "stars": 16432,
+      "forks": 2052
+    },
+    "GLips/Figma-Context-MCP": {
+      "stars": 16417,
+      "forks": 1306
+    },
+    "tracel-ai/burn": {
+      "stars": 16413,
+      "forks": 1153
+    },
+    "apache/doris": {
+      "stars": 16296,
+      "forks": 4054
+    },
+    "modelscope/ms-swift": {
+      "stars": 16278,
+      "forks": 1871
+    },
+    "coderamp-labs/gitingest": {
+      "stars": 16264,
+      "forks": 1227
+    },
+    "Anionex/banana-slides": {
+      "stars": 16168,
+      "forks": 1800
+    },
+    "ramitsurana/awesome-kubernetes": {
+      "stars": 16154,
+      "forks": 2531
+    },
+    "treeverse/dvc": {
+      "stars": 16036,
+      "forks": 1361
+    },
+    "T8RIN/ImageToolbox": {
+      "stars": 15989,
+      "forks": 710
+    },
+    "Unstructured-IO/unstructured": {
+      "stars": 15836,
+      "forks": 1431
+    },
+    "Thysrael/Horizon": {
+      "stars": 15828,
+      "forks": 2309
+    },
+    "electerm/electerm": {
+      "stars": 15823,
+      "forks": 1279
+    },
+    "NanmiCoder/cc-haha": {
+      "stars": 15785,
+      "forks": 8617
+    },
+    "DataTalksClub/mlops-zoomcamp": {
+      "stars": 15643,
+      "forks": 3093
+    },
+    "corsairdev/corsair": {
+      "stars": 15583,
+      "forks": 746
+    },
+    "livekit/agents": {
+      "stars": 15530,
+      "forks": 4278
+    },
+    "oblien/openship": {
+      "stars": 15517,
+      "forks": 1422
+    },
+    "n8n-io/self-hosted-ai-starter-kit": {
+      "stars": 15437,
+      "forks": 3819
+    },
+    "theonedev/onedev": {
+      "stars": 15398,
+      "forks": 993
+    },
+    "cactus-compute/cactus": {
+      "stars": 15308,
+      "forks": 1114
+    },
+    "albumentations-team/albumentations": {
+      "stars": 15296,
+      "forks": 1716
+    },
+    "e2b-dev/E2B": {
+      "stars": 15186,
+      "forks": 1205
+    },
+    "optuna/optuna": {
+      "stars": 15170,
+      "forks": 1494
+    },
+    "DataTalksClub/machine-learning-zoomcamp": {
+      "stars": 15077,
+      "forks": 3338
+    },
+    "casdoor/casdoor": {
+      "stars": 15060,
+      "forks": 1952
+    },
+    "botpress/botpress": {
+      "stars": 15018,
+      "forks": 2290
+    },
+    "semantica-agi/semantica": {
+      "stars": 14998,
+      "forks": 1799
+    },
+    "mnfst/awesome-free-llm-apis": {
+      "stars": 14935,
+      "forks": 1902
+    },
+    "carla-simulator/carla": {
+      "stars": 14789,
+      "forks": 4765
+    },
+    "nltk/nltk": {
+      "stars": 14777,
+      "forks": 3114
+    },
+    "fathah/hermes-desktop": {
+      "stars": 14689,
+      "forks": 1641
+    },
+    "browseros-ai/BrowserOS": {
+      "stars": 14644,
+      "forks": 1598
+    },
+    "gunthercox/ChatterBot": {
+      "stars": 14528,
+      "forks": 4400
+    },
+    "nanobrowser/nanobrowser": {
+      "stars": 14519,
+      "forks": 1573
+    },
+    "isl-org/Open3D": {
+      "stars": 14310,
+      "forks": 2664
+    },
+    "OpenByteInc/QuantDinger": {
+      "stars": 14293,
+      "forks": 2921
+    },
+    "chthollyphile/folia-major": {
+      "stars": 14270,
+      "forks": 1521
+    },
+    "nmap/nmap": {
+      "stars": 14223,
+      "forks": 3026
+    },
+    "BasedHardware/omi": {
+      "stars": 14149,
+      "forks": 2727
+    },
+    "DLR-RM/stable-baselines3": {
+      "stars": 14112,
+      "forks": 2188
+    },
+    "YaoFANGUK/video-subtitle-remover": {
+      "stars": 14087,
+      "forks": 1742
+    },
+    "EverMind-AI/EverOS": {
+      "stars": 14079,
+      "forks": 996
+    },
+    "huggingface/speech-to-speech": {
+      "stars": 13980,
+      "forks": 1758
+    },
+    "apache/tvm": {
+      "stars": 13946,
+      "forks": 4071
+    },
+    "pinpoint-apm/pinpoint": {
+      "stars": 13877,
+      "forks": 3735
+    },
+    "StarTrail-org/LEANN": {
+      "stars": 13865,
+      "forks": 1302
+    },
+    "puckeditor/puck": {
+      "stars": 13840,
+      "forks": 1068
+    },
+    "neuml/txtai": {
+      "stars": 13821,
+      "forks": 1130
+    },
+    "Lightning-AI/litgpt": {
+      "stars": 13781,
+      "forks": 1566
+    },
+    "doocs/md": {
+      "stars": 13590,
+      "forks": 2262
+    },
+    "langchain4j/langchain4j": {
+      "stars": 13497,
+      "forks": 2741
+    },
+    "dair-ai/AI-Papers-of-the-Week": {
+      "stars": 13419,
+      "forks": 836
+    },
+    "TencentCloud/Octop": {
+      "stars": 13185,
+      "forks": 1879
+    },
+    "codexu/note-gen": {
+      "stars": 13112,
+      "forks": 996
+    },
+    "jacobgil/pytorch-grad-cam": {
+      "stars": 13026,
+      "forks": 1714
+    },
+    "humanlayer/humanlayer": {
+      "stars": 13016,
+      "forks": 1110
+    },
+    "axolotl-ai-cloud/axolotl": {
+      "stars": 12784,
+      "forks": 1491
+    },
+    "adongwanai/AgentGuide": {
+      "stars": 12645,
+      "forks": 1200
+    },
+    "MemTensor/MemOS": {
+      "stars": 12607,
+      "forks": 1144
+    },
+    "LMCache/LMCache": {
+      "stars": 12603,
+      "forks": 2266
+    },
+    "dataelement/bisheng": {
+      "stars": 12565,
+      "forks": 2089
+    },
+    "kornia/kornia": {
+      "stars": 12539,
+      "forks": 1574
+    },
+    "jina-ai/reader": {
+      "stars": 12320,
+      "forks": 908
+    },
+    "cocoindex-io/cocoindex": {
+      "stars": 12017,
+      "forks": 945
+    },
+    "KKKKhazix/AIHOT": {
+      "stars": 11989,
+      "forks": 2758
+    },
+    "cobusgreyling/loop-engineering": {
+      "stars": 11898,
+      "forks": 1589
+    },
+    "EKKOLearnAI/ekko-studio": {
+      "stars": 11896,
+      "forks": 1484
+    },
+    "ludwig-ai/ludwig": {
+      "stars": 11796,
+      "forks": 1214
+    },
+    "trailhq/Trail-Code": {
+      "stars": 11730,
+      "forks": 1053
+    },
+    "omnigent-ai/omnigent": {
+      "stars": 11729,
+      "forks": 1992
+    },
+    "elie222/rakazo": {
+      "stars": 11468,
+      "forks": 2044
+    },
+    "StarTrail-org/PixelRAG": {
+      "stars": 11456,
+      "forks": 1036
+    },
+    "spinabot/brigade": {
+      "stars": 11388,
+      "forks": 85
+    },
+    "voxel51/fiftyone": {
+      "stars": 11378,
+      "forks": 859
+    },
+    "wandb/wandb": {
+      "stars": 11366,
+      "forks": 933
+    },
+    "langchain-ai/open-swe": {
+      "stars": 11297,
+      "forks": 1330
+    },
+    "mobile-next/mobile-mcp": {
+      "stars": 11228,
+      "forks": 997
+    },
+    "tambo-ai/tambo": {
+      "stars": 11227,
+      "forks": 578
+    },
+    "aden-hive/hive": {
+      "stars": 11210,
+      "forks": 5629
+    },
+    "triton-inference-server/server": {
+      "stars": 11190,
+      "forks": 1888
+    },
+    "makecindy/cindy": {
+      "stars": 11131,
+      "forks": 1480
+    },
+    "CVHub520/X-AnyLabeling": {
+      "stars": 11130,
+      "forks": 1241
+    },
+    "MakazhanAlpamys/Soup": {
+      "stars": 11126,
+      "forks": 1846
+    },
+    "wangzan101/Mika": {
+      "stars": 11104,
+      "forks": 2463
+    },
+    "VoltAgent/voltagent": {
+      "stars": 11092,
+      "forks": 1232
+    },
+    "kedro-org/kedro": {
+      "stars": 11077,
+      "forks": 1108
+    },
+    "huggingface/chat-ui": {
+      "stars": 11072,
+      "forks": 1741
+    },
+    "Tencent/BrowserSkill": {
+      "stars": 11009,
+      "forks": 823
+    },
+    "skypilot-org/skypilot": {
+      "stars": 10945,
+      "forks": 1395
+    },
+    "esimov/caire": {
+      "stars": 10936,
+      "forks": 402
+    },
+    "OpenPipe/ART": {
+      "stars": 10912,
+      "forks": 1014
+    },
+    "TykTechnologies/tyk": {
+      "stars": 10910,
+      "forks": 1176
+    },
+    "autogluon/autogluon": {
+      "stars": 10863,
+      "forks": 1225
+    },
+    "doccano/doccano": {
+      "stars": 10827,
+      "forks": 1817
+    },
+    "Yorko/mlcourse.ai": {
+      "stars": 10827,
+      "forks": 5660
+    },
+    "mengxi-ream/read-frog": {
+      "stars": 10672,
+      "forks": 837
+    },
+    "chaitin/PandaWiki": {
+      "stars": 10655,
+      "forks": 1055
+    },
+    "wonderwhy-er/DesktopCommanderMCP": {
+      "stars": 10584,
+      "forks": 1331
+    },
+    "FailproofAI/failproofai": {
+      "stars": 10542,
+      "forks": 595
+    },
+    "neondatabase/electric": {
+      "stars": 10448,
+      "forks": 405
+    },
+    "SWE-agent/mini-swe-agent": {
+      "stars": 10442,
+      "forks": 1411
+    },
+    "Netflix/metaflow": {
+      "stars": 10387,
+      "forks": 1421
+    },
+    "open-slide/open-slide": {
+      "stars": 10343,
+      "forks": 747
+    },
+    "mdiri-ai/SoduWork": {
+      "stars": 10340,
+      "forks": 1030
+    },
+    "satellite-image-deep-learning/techniques": {
+      "stars": 10329,
+      "forks": 1646
+    },
+    "astrid-runtime/astrid": {
+      "stars": 10300,
+      "forks": 146
+    },
+    "roboflow/rf-detr": {
+      "stars": 10279,
+      "forks": 1292
+    },
+    "alexeygrigorev/data-science-interviews": {
+      "stars": 10267,
+      "forks": 2158
+    },
+    "sktime/sktime": {
+      "stars": 10119,
+      "forks": 2646
+    },
+    "AAswordman/Operit": {
+      "stars": 10095,
+      "forks": 902
+    },
+    "polakowo/vectorbt": {
+      "stars": 10078,
+      "forks": 1361
+    },
+    "johnkerl/miller": {
+      "stars": 10074,
+      "forks": 276
+    },
+    "gorse-io/gorse": {
+      "stars": 9950,
+      "forks": 932
+    },
+    "GetBindu/Bindu": {
+      "stars": 9931,
+      "forks": 657
+    },
+    "MervinPraison/PraisonAI": {
+      "stars": 9879,
+      "forks": 1655
+    },
+    "Gentleman-Programming/gentle-ai": {
+      "stars": 9879,
+      "forks": 919
+    },
+    "apache/seatunnel": {
+      "stars": 9866,
+      "forks": 2491
+    },
+    "xorbitsai/inference": {
+      "stars": 9713,
+      "forks": 920
+    },
+    "BoundaryML/baml": {
+      "stars": 9662,
+      "forks": 534
+    },
+    "unit8co/darts": {
+      "stars": 9616,
+      "forks": 1113
+    },
+    "kyrolabs/awesome-langchain": {
+      "stars": 9612,
+      "forks": 1021
+    },
+    "BitterSecurity/Decepticon": {
+      "stars": 9497,
+      "forks": 1860
+    },
+    "rikkahub/rikkahub": {
+      "stars": 9473,
+      "forks": 969
+    },
+    "oumi-ai/oumi": {
+      "stars": 9441,
+      "forks": 806
+    },
+    "strands-agents/harness-sdk": {
+      "stars": 9431,
+      "forks": 1637
+    },
+    "0xPlaygrounds/rig": {
+      "stars": 9416,
+      "forks": 1051
+    },
+    "ai-boost/awesome-prompts": {
+      "stars": 9412,
+      "forks": 918
+    },
+    "dotnet/machinelearning": {
+      "stars": 9359,
+      "forks": 1969
+    },
+    "modelscope/modelscope": {
+      "stars": 9259,
+      "forks": 992
+    },
+    "catboost/catboost": {
+      "stars": 9236,
+      "forks": 1366
+    },
+    "WenyuChiou/awesome-agentic-ai-zh": {
+      "stars": 9219,
+      "forks": 1130
+    },
+    "liyupi/codefather": {
+      "stars": 9207,
+      "forks": 1364
+    },
+    "WangRongsheng/awesome-LLM-resources": {
+      "stars": 9199,
+      "forks": 1122
+    },
+    "bentoml/BentoML": {
+      "stars": 8973,
+      "forks": 1082
+    },
+    "iflytek/astron-agent": {
+      "stars": 8947,
+      "forks": 916
+    },
+    "vercel-labs/ui": {
+      "stars": 8824,
+      "forks": 319
+    },
+    "fishaudio/Bert-VITS2": {
+      "stars": 8799,
+      "forks": 1308
+    },
+    "PriorLabs/TabPFN": {
+      "stars": 8613,
+      "forks": 842
+    },
+    "JetBrains/thinkrail": {
+      "stars": 8585,
+      "forks": 558
+    },
+    "bitsandbytes-foundation/bitsandbytes": {
+      "stars": 8560,
+      "forks": 964
+    },
+    "MiroMindAI/MiroThinker": {
+      "stars": 8463,
+      "forks": 650
+    },
+    "py-why/dowhy": {
+      "stars": 8434,
+      "forks": 1082
+    },
+    "lmcinnes/umap": {
+      "stars": 8349,
+      "forks": 904
+    },
+    "LibrePhotos/librephotos": {
+      "stars": 8199,
+      "forks": 426
+    },
+    "lanpa/tensorboardX": {
+      "stars": 8008,
+      "forks": 851
+    },
+    "MaartenGr/BERTopic": {
+      "stars": 8005,
+      "forks": 939
+    },
+    "stanfordnlp/stanza": {
+      "stars": 7934,
+      "forks": 969
+    },
+    "Tencent/AI-Infra-Guard": {
+      "stars": 7916,
+      "forks": 850
+    },
+    "HenryNdubuaku/intelligent-systems-compendium": {
+      "stars": 7836,
+      "forks": 974
+    },
+    "flyteorg/flyte": {
+      "stars": 7809,
+      "forks": 926
+    },
+    "alteryx/featuretools": {
+      "stars": 7705,
+      "forks": 915
+    },
+    "MrLesk/Backlog.md": {
+      "stars": 7653,
+      "forks": 518
+    },
+    "ValueCell-ai/ClawX": {
+      "stars": 7578,
+      "forks": 1133
+    },
+    "HIPS/autograd": {
+      "stars": 7559,
+      "forks": 965
+    },
+    "datawhalechina/fun-rec": {
+      "stars": 7540,
+      "forks": 1038
+    },
+    "Col-E/Recaf": {
+      "stars": 7510,
+      "forks": 549
+    },
+    "ZSeven-W/openpencil": {
+      "stars": 7504,
+      "forks": 649
+    },
+    "apache/hertzbeat": {
+      "stars": 7494,
+      "forks": 1379
+    },
+    "lance-format/lance": {
+      "stars": 7437,
+      "forks": 987
+    },
+    "kyegomez/swarms": {
+      "stars": 7433,
+      "forks": 1092
+    },
+    "feast-dev/feast": {
+      "stars": 7384,
+      "forks": 1526
+    },
+    "tech-leads-club/agent-skills": {
+      "stars": 7252,
+      "forks": 572
+    },
+    "flwrlabs/flower": {
+      "stars": 7245,
+      "forks": 1268
+    },
+    "vespa-engine/vespa": {
+      "stars": 7213,
+      "forks": 756
+    },
+    "Mai-with-u/MaiBot": {
+      "stars": 7212,
+      "forks": 803
+    },
+    "TokenRhythm/opensquilla": {
+      "stars": 7185,
+      "forks": 601
+    },
+    "mizorewww/laya-mlx": {
+      "stars": 7151,
+      "forks": 574
+    },
+    "guess-js/guess": {
+      "stars": 7116,
+      "forks": 197
+    },
+    "phone-harness/phone-harness": {
+      "stars": 7080,
+      "forks": 733
+    },
+    "amitness/learning": {
+      "stars": 7008,
+      "forks": 872
+    },
+    "interpretml/interpret": {
+      "stars": 7003,
+      "forks": 807
+    },
+    "olimorris/codecompanion.nvim": {
+      "stars": 6973,
+      "forks": 480
+    },
+    "clearml/clearml": {
+      "stars": 6971,
+      "forks": 818
+    },
+    "macro-inc/macro": {
+      "stars": 6911,
+      "forks": 679
+    },
+    "stagewise-io/stagewise": {
+      "stars": 6837,
+      "forks": 510
+    },
+    "alesha-pro/llm.asm": {
+      "stars": 6797,
+      "forks": 1000
+    },
+    "purocean/yn": {
+      "stars": 6783,
+      "forks": 919
+    },
+    "truefoundry/trueforge": {
+      "stars": 6716,
+      "forks": 592
+    },
+    "speedyapply/2027-AI-College-Jobs": {
+      "stars": 6702,
+      "forks": 245
+    },
+    "agentscope-ai/agentscope-java": {
+      "stars": 6618,
+      "forks": 1705
+    },
+    "faridrashidi/kaggle-solutions": {
+      "stars": 6572,
+      "forks": 2337
+    },
+    "tconbeer/harlequin": {
+      "stars": 6561,
+      "forks": 195
+    },
+    "rlaope/oh-my-hermes": {
+      "stars": 6555,
+      "forks": 539
+    },
+    "amazon-science/chronos-forecasting": {
+      "stars": 6494,
+      "forks": 792
+    },
+    "jihe520/MathModelAgent": {
+      "stars": 6490,
+      "forks": 467
+    },
+    "promptslab/Awesome-Prompt-Engineering": {
+      "stars": 6478,
+      "forks": 819
+    },
+    "haifengl/smile": {
+      "stars": 6444,
+      "forks": 1150
+    },
+    "ThinkInAIXYZ/deepchat": {
+      "stars": 6439,
+      "forks": 823
+    },
+    "tensorflow/serving": {
+      "stars": 6367,
+      "forks": 2201
+    },
+    "ModelEngine-Group/nexent": {
+      "stars": 6361,
+      "forks": 809
+    },
+    "Trusted-AI/adversarial-robustness-toolbox": {
+      "stars": 6345,
+      "forks": 1361
+    },
+    "KevinMusgrave/pytorch-metric-learning": {
+      "stars": 6344,
+      "forks": 670
+    },
+    "tensorflow/docs": {
+      "stars": 6334,
+      "forks": 5303
+    },
+    "kserve/kserve": {
+      "stars": 6309,
+      "forks": 1836
+    },
+    "vercel/eve": {
+      "stars": 6236,
+      "forks": 708
+    },
+    "rasbt/reasoning-from-scratch": {
+      "stars": 6210,
+      "forks": 1020
+    },
+    "online-ml/river": {
+      "stars": 6174,
+      "forks": 853
+    },
+    "PenglongHuang/chinese-novelist-skill": {
+      "stars": 6171,
+      "forks": 839
+    },
+    "OpenSenseNova/SenseNova-Skills": {
+      "stars": 6147,
+      "forks": 449
+    },
+    "vcaesar/riot": {
+      "stars": 6072,
+      "forks": 466
+    },
+    "UfoMiao/zcf": {
+      "stars": 6062,
+      "forks": 419
+    },
+    "PawanOsman/OpenCursor": {
+      "stars": 6048,
+      "forks": 1032
+    },
+    "areal-project/AReaL": {
+      "stars": 5957,
+      "forks": 687
+    },
+    "ghuntley/how-to-build-a-coding-agent": {
+      "stars": 5956,
+      "forks": 683
+    },
+    "vercel-labs/open-agents": {
+      "stars": 5934,
+      "forks": 751
+    },
+    "the-open-agent/openagent": {
+      "stars": 5780,
+      "forks": 680
+    },
+    "PurpleDoubleD/locally-uncensored": {
+      "stars": 5749,
+      "forks": 904
+    },
+    "KnockOutEZ/wigolo": {
+      "stars": 5581,
+      "forks": 475
+    },
+    "looplj/axonhub": {
+      "stars": 5535,
+      "forks": 783
+    },
+    "ZJU-REAL/Easel": {
+      "stars": 5306,
+      "forks": 870
+    },
+    "kirodotdev/KiroCrew": {
+      "stars": 5289,
+      "forks": 1176
+    },
+    "kuafuai/andee": {
+      "stars": 5285,
+      "forks": 299
+    },
+    "iflytek/astron-rpa": {
+      "stars": 5251,
+      "forks": 488
+    },
+    "InternLM/xtuner": {
+      "stars": 5223,
+      "forks": 468
+    },
+    "WuKongIM/WuKongIM": {
+      "stars": 5044,
+      "forks": 719
+    },
+    "walkinglabs/hands-on-modern-rl": {
+      "stars": 5044,
+      "forks": 371
+    },
+    "rivet-dev/agentos": {
+      "stars": 4951,
+      "forks": 287
+    },
+    "spacering-net/codeg": {
+      "stars": 4914,
+      "forks": 607
+    },
+    "kubernetes-sigs/agent-sandbox": {
+      "stars": 4869,
+      "forks": 663
+    },
+    "embabel/embabel-agent": {
+      "stars": 4583,
+      "forks": 458
+    },
+    "nageoffer/ragent": {
+      "stars": 4565,
+      "forks": 946
+    },
+    "gptme/gptme": {
+      "stars": 4507,
+      "forks": 500
+    },
+    "synthetic-sciences/openscience": {
+      "stars": 4489,
+      "forks": 561
+    },
+    "archestra-ai/archestra": {
+      "stars": 4476,
+      "forks": 1229
+    },
+    "zgsm-ai/costrict": {
+      "stars": 4468,
+      "forks": 205
+    },
+    "lintsinghua/claude-code-book": {
+      "stars": 4411,
+      "forks": 849
+    },
+    "ascending-llc/jarvis-registry": {
+      "stars": 4372,
+      "forks": 670
+    },
+    "algorithmicsuperintelligence/optillm": {
+      "stars": 4350,
+      "forks": 398
+    },
+    "dataelement/Clawith": {
+      "stars": 4199,
+      "forks": 697
+    },
+    "snap-stanford/Biomni": {
+      "stars": 4144,
+      "forks": 755
+    },
+    "CherryHQ/cherry-studio-app": {
+      "stars": 4123,
+      "forks": 330
+    },
+    "samber/cc-skills-golang": {
+      "stars": 4115,
+      "forks": 277
+    },
+    "Paper2Poster/Paper2Poster": {
+      "stars": 4086,
+      "forks": 290
+    },
+    "Nixtla/nixtla": {
+      "stars": 4059,
+      "forks": 347
+    },
+    "anymorph-ai/morph-code": {
+      "stars": 4055,
+      "forks": 620
+    },
+    "yuruotong1/autoMate": {
+      "stars": 4013,
+      "forks": 494
+    },
+    "evalstate/fast-agent": {
+      "stars": 3986,
+      "forks": 482
+    },
+    "agentscope-ai/ReMe": {
+      "stars": 3906,
+      "forks": 364
+    },
+    "edison7009/EchoBird": {
+      "stars": 3616,
+      "forks": 410
+    },
+    "awslabs/agentcore-samples": {
+      "stars": 3584,
+      "forks": 1409
+    },
+    "LinShunKang/MyPerf4J": {
+      "stars": 3566,
+      "forks": 551
+    },
+    "sugarforever/chat-ollama": {
+      "stars": 3534,
+      "forks": 567
+    },
+    "Mangi-11/Eta": {
+      "stars": 3509,
+      "forks": 425
+    },
+    "RuoJi6/ARTEX": {
+      "stars": 3479,
+      "forks": 2029
+    },
+    "taishi-i/awesome-ChatGPT-repositories": {
+      "stars": 3422,
+      "forks": 631
+    },
+    "Prism-Shadow/penguin-harness": {
+      "stars": 3422,
+      "forks": 375
+    },
+    "metorial/metorial": {
+      "stars": 3387,
+      "forks": 372
+    },
+    "QwenAudio/qwen-audio-agent": {
+      "stars": 3360,
+      "forks": 367
+    },
+    "snyk/agent-scan": {
+      "stars": 3331,
+      "forks": 314
+    },
+    "xlang-ai/OSWorld": {
+      "stars": 3295,
+      "forks": 579
+    },
+    "zjunlp/LLMAgentPapers": {
+      "stars": 3153,
+      "forks": 200
+    },
+    "MemMachine/MemMachine": {
+      "stars": 3102,
+      "forks": 232
+    },
+    "slavakurilyak/awesome-ai-agents": {
+      "stars": 3092,
+      "forks": 816
+    },
+    "Zleap-AI/SAG": {
+      "stars": 3073,
+      "forks": 234
+    },
+    "liangdabiao/Seedance2-Storyboard-Generator": {
+      "stars": 3044,
+      "forks": 409
+    },
+    "zilliztech/memsearch": {
+      "stars": 3021,
+      "forks": 302
+    },
+    "EvanBacon/serve-sim": {
+      "stars": 2997,
+      "forks": 175
+    },
+    "NVlabs/LongLive": {
+      "stars": 2973,
+      "forks": 284
+    },
+    "felinics/Memoh": {
+      "stars": 2841,
+      "forks": 270
+    },
+    "cisco-ai-defense/skill-scanner": {
+      "stars": 2815,
+      "forks": 357
+    },
+    "ddalcu/mlx-serve": {
+      "stars": 2804,
+      "forks": 321
+    },
+    "LearnPrompt/LearnPrompt": {
+      "stars": 2781,
+      "forks": 234
+    },
+    "Helvesec/rmux": {
+      "stars": 2717,
+      "forks": 179
+    },
+    "Agent-Field/agentfield": {
+      "stars": 2701,
+      "forks": 456
+    },
+    "TNT-Likely/PanWatch": {
+      "stars": 2662,
+      "forks": 475
+    },
+    "Zafer-Liu/Data-Analysis-Agent": {
+      "stars": 2634,
+      "forks": 233
+    },
+    "yyjeqhc/webcodex": {
+      "stars": 2592,
+      "forks": 375
+    },
+    "whitecircle/halo": {
+      "stars": 2542,
+      "forks": 1272
+    },
+    "KevRojo/Dulus": {
+      "stars": 2391,
+      "forks": 18
+    },
+    "MemTensor/memmy-agent": {
+      "stars": 2383,
+      "forks": 233
+    },
+    "ginlix-ai/LangAlpha": {
+      "stars": 2379,
+      "forks": 399
+    },
+    "tddworks/baguette": {
+      "stars": 2366,
+      "forks": 141
+    },
+    "tinyfish-io/tinyfish-cookbook": {
+      "stars": 2359,
+      "forks": 370
+    },
+    "microsoft/intelligent-terminal": {
+      "stars": 2346,
+      "forks": 192
+    },
+    "jenkinsci/kubernetes-plugin": {
+      "stars": 2320,
+      "forks": 1293
+    },
+    "tensorchord/envd": {
+      "stars": 2253,
+      "forks": 170
+    },
+    "alpic-ai/skybridge": {
+      "stars": 2221,
+      "forks": 145
+    },
+    "photon-hq/spectrum-ts": {
+      "stars": 2217,
+      "forks": 284
+    },
+    "neuron-core/neuron-ai": {
+      "stars": 2197,
+      "forks": 262
+    },
+    "Xnhyacinth/Awesome-LLM-Long-Context-Modeling": {
+      "stars": 2196,
+      "forks": 108
+    },
+    "samchon/nestia": {
+      "stars": 2186,
+      "forks": 128
+    },
+    "omnimind-ai/OmniBot": {
+      "stars": 2180,
+      "forks": 158
+    },
+    "AnalyseDeCircuit/oxideterm": {
+      "stars": 2180,
+      "forks": 195
+    },
+    "google-gemini/genai-processors": {
+      "stars": 2139,
+      "forks": 233
+    },
+    "volcano-sh/volcano": {
+      "stars": 6143,
+      "forks": 1690
+    },
+    "shimat/opencvsharp": {
+      "stars": 6137,
+      "forks": 1243
+    },
+    "FederatedAI/FATE": {
+      "stars": 6113,
+      "forks": 1569
+    },
+    "uber/causalml": {
+      "stars": 6060,
+      "forks": 902
+    },
+    "rllm-org/rllm": {
+      "stars": 5941,
+      "forks": 651
+    },
+    "Eventual-Inc/Daft": {
+      "stars": 5886,
+      "forks": 609
+    },
+    "NVIDIA/DALI": {
+      "stars": 5810,
+      "forks": 693
+    },
+    "biolab/orange3": {
+      "stars": 5777,
+      "forks": 1121
+    },
+    "thuquant/awesome-quant": {
+      "stars": 5770,
+      "forks": 1104
+    },
+    "mlpack/mlpack": {
+      "stars": 5738,
+      "forks": 1744
+    },
+    "zenml-io/zenml": {
+      "stars": 5663,
+      "forks": 682
+    },
+    "obss/sahi": {
+      "stars": 5638,
+      "forks": 796
+    },
+    "rasbt/machine-learning-book": {
+      "stars": 5507,
+      "forks": 1879
+    },
+    "wb14123/seq2seq-couplet": {
+      "stars": 5473,
+      "forks": 1044
+    },
+    "sacridini/Awesome-Geospatial": {
+      "stars": 5414,
+      "forks": 927
+    },
+    "WeThinkIn/AIGC-Interview-Book": {
+      "stars": 5393,
+      "forks": 508
+    },
+    "NVIDIA/cuml": {
+      "stars": 5337,
+      "forks": 690
+    },
+    "Kiln-AI/Kiln": {
+      "stars": 5331,
+      "forks": 408
+    },
+    "awslabs/gluonts": {
+      "stars": 5268,
+      "forks": 850
+    },
+    "microsoft/SynapseML": {
+      "stars": 5264,
+      "forks": 877
+    },
+    "grobidOrg/grobid": {
+      "stars": 5262,
+      "forks": 578
+    },
+    "pytorch/executorch": {
+      "stars": 5219,
+      "forks": 1303
+    },
+    "arxhr007/Aliens_eye": {
+      "stars": 5140,
+      "forks": 608
+    },
+    "tonyzedginidze/awesome-opensource-ai": {
+      "stars": 5112,
+      "forks": 865
+    },
+    "changyeyu/LLM-RL-Visualized": {
+      "stars": 5072,
+      "forks": 484
+    },
+    "sktime/pytorch-forecasting": {
+      "stars": 5019,
+      "forks": 975
+    },
+    "Nixtla/statsforecast": {
+      "stars": 5016,
+      "forks": 455
+    },
+    "dusty-nv/jetson-containers": {
+      "stars": 4911,
+      "forks": 853
+    },
+    "mcmonkeyprojects/SwarmUI": {
+      "stars": 4869,
+      "forks": 501
+    },
+    "deepjavalibrary/djl": {
+      "stars": 4866,
+      "forks": 765
+    },
+    "pytorch/ignite": {
+      "stars": 4811,
+      "forks": 801
+    },
+    "rust-ml/linfa": {
+      "stars": 4783,
+      "forks": 337
+    },
+    "FluxML/Flux.jl": {
+      "stars": 4756,
+      "forks": 633
+    },
+    "esimov/pigo": {
+      "stars": 4751,
+      "forks": 322
+    },
+    "google-deepmind/dm_control": {
+      "stars": 4744,
+      "forks": 781
+    },
+    "makcedward/nlpaug": {
+      "stars": 4667,
+      "forks": 470
+    },
+    "tensorflow/datasets": {
+      "stars": 4612,
+      "forks": 1599
+    },
+    "SwanHubX/SwanLab": {
+      "stars": 4446,
+      "forks": 243
+    },
+    "Moataz-Elmesmary/Data-Science-Roadmap": {
+      "stars": 4442,
+      "forks": 636
+    },
+    "limix-ldm-ai/LimiX": {
+      "stars": 4436,
+      "forks": 315
+    },
+    "microsoft/FLAML": {
+      "stars": 4431,
+      "forks": 596
+    },
+    "aadi1011/AI-ML-Roadmap-from-scratch": {
+      "stars": 4348,
+      "forks": 793
+    },
+    "Nixtla/neuralforecast": {
+      "stars": 4338,
+      "forks": 545
+    },
+    "astroautomata/PySR": {
+      "stars": 4333,
+      "forks": 406
+    },
+    "kubeflow/pipelines": {
+      "stars": 4280,
+      "forks": 2231
+    },
+    "opengeos/segment-geospatial": {
+      "stars": 4237,
+      "forks": 459
+    },
+    "huggingface/huggingface_hub": {
+      "stars": 4118,
+      "forks": 1391
+    },
+    "arman-bd/guppylm": {
+      "stars": 4117,
+      "forks": 396
+    },
+    "aurelio-labs/semantic-router": {
+      "stars": 4073,
+      "forks": 403
+    },
+    "iree-org/iree": {
+      "stars": 4045,
+      "forks": 1090
+    },
+    "TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials": {
+      "stars": 4039,
+      "forks": 1616
+    },
+    "google/deepvariant": {
+      "stars": 3849,
+      "forks": 814
+    },
+    "lightly-ai/lightly": {
+      "stars": 3840,
+      "forks": 388
+    },
+    "enactic/openarm": {
+      "stars": 3760,
+      "forks": 408
+    },
+    "polyaxon/polyaxon": {
+      "stars": 3758,
+      "forks": 328
+    },
+    "edtechre/pybroker": {
+      "stars": 3734,
+      "forks": 468
+    },
+    "truera/trulens": {
+      "stars": 3718,
+      "forks": 427
+    }
+  }
+}
