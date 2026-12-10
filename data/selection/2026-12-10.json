@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:57:16.410301Z",
+  "primary": {
+    "full_name": "BaaRai/ARTEX",
+    "score": 0.995847,
+    "reason": "score=0.996, Δ1d=+919(snapshot), Δ7d=+6350, recency=1.00, topic=1.00",
+    "flags": [],
+    "repo": {
+      "full_name": "BaaRai/ARTEX",
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "stars": 36197,
+      "forks": 13117,
+      "open_issues": 212,
+      "archived": false,
+      "fork": false,
+      "license_spdx": "AGPL-3.0",
+      "created_at": "2026-10-08T21:14:39Z",
+      "pushed_at": "2026-12-10T14:56:19Z",
+      "html_url": "https://github.com/BaaRai/ARTEX"
+    }
+  },
+  "backups": [
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "score": 0.976471,
+      "reason": "score=0.976, Δ1d=+1094(trending), Δ7d=+2095, recency=0.91, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "PurpleDoubleD/locally-uncensored",
+        "owner": "PurpleDoubleD",
+        "name": "locally-uncensored",
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "ai-chat",
+          "ai-studio",
+          "all-in-one",
+          "coding-agent",
+          "desktop-app",
+          "flux",
+          "image-generation",
+          "linux",
+          "llm",
+          "local-ai",
+          "local-llm",
+          "open-source",
+          "privacy",
+          "self-hosted",
+          "stable-diffusion",
+          "uncensored",
+          "uncensored-ai",
+          "video-generation",
+          "windows"
+        ],
+        "stars": 6952,
+        "forks": 997,
+        "open_issues": 45,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "AGPL-3.0",
+        "created_at": "2026-03-24T21:52:47Z",
+        "pushed_at": "2026-12-09T01:36:09Z",
+        "html_url": "https://github.com/PurpleDoubleD/locally-uncensored"
+      }
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "score": 0.965627,
+      "reason": "score=0.966, Δ1d=+167(snapshot), Δ7d=+2045, recency=1.00, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "alesha-pro/llm.asm",
+        "owner": "alesha-pro",
+        "name": "llm.asm",
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+        "language": "Assembly",
+        "topics": [
+          "assembly",
+          "avx2",
+          "bare-metal",
+          "gpu",
+          "llm",
+          "machine-learning",
+          "nasm",
+          "nvidia",
+          "osdev",
+          "qwen",
+          "rtx3090",
+          "sass",
+          "transformer",
+          "x86-64"
+        ],
+        "stars": 6964,
+        "forks": 1027,
+        "open_issues": 55,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "MIT",
+        "created_at": "2026-11-25T07:28:51Z",
+        "pushed_at": "2026-12-08T19:26:15Z",
+        "html_url": "https://github.com/alesha-pro/llm.asm"
+      }
+    }
+  ],
+  "validation_calls": 3,
+  "rejected": [
+    {
+      "full_name": "hypit-ai/hypit",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "whitecircle/halo",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "mnfst/awesome-free-llm-apis",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "Tencent/WeKnora",
+      "rule": "no_license"
+    }
+  ]
+}
