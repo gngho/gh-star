@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T15:02:52.902739Z",
+  "primary": {
+    "full_name": "BaaRai/ARTEX",
+    "score": 0.96702,
+    "reason": "score=0.967, Δ1d=+1170(trending), Δ7d=+6608, recency=1.00, topic=1.00",
+    "flags": [],
+    "repo": {
+      "full_name": "BaaRai/ARTEX",
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "stars": 41140,
+      "forks": 14999,
+      "open_issues": 170,
+      "archived": false,
+      "fork": false,
+      "license_spdx": "AGPL-3.0",
+      "created_at": "2026-10-08T21:14:39Z",
+      "pushed_at": "2026-12-14T14:17:33Z",
+      "html_url": "https://github.com/BaaRai/ARTEX"
+    }
+  },
+  "backups": [
+    {
+      "full_name": "heygen-com/hyperframes",
+      "score": 0.907005,
+      "reason": "score=0.907, Δ1d=+2731(trending), Δ7d=+5778, recency=0.89, topic=0.50",
+      "flags": [],
+      "repo": {
+        "full_name": "heygen-com/hyperframes",
+        "owner": "heygen-com",
+        "name": "hyperframes",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "ai-agents",
+          "ai-video",
+          "ai-video-editor",
+          "animation",
+          "claude-code",
+          "ffmpeg",
+          "gsap",
+          "html",
+          "html-to-video",
+          "mcp",
+          "motion-graphics",
+          "puppeteer",
+          "remotion-alternative",
+          "rendering",
+          "typescript",
+          "video-editing",
+          "video-editor",
+          "video-generation"
+        ],
+        "stars": 103104,
+        "forks": 9784,
+        "open_issues": 287,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "Apache-2.0",
+        "created_at": "2026-03-10T01:51:06Z",
+        "pushed_at": "2026-12-14T14:59:38Z",
+        "html_url": "https://github.com/heygen-com/hyperframes"
+      }
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "score": 0.905313,
+      "reason": "score=0.905, Δ1d=+852(trending), Δ7d=+3026, recency=0.83, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "koala73/worldmonitor",
+        "owner": "koala73",
+        "name": "worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ],
+        "stars": 94677,
+        "forks": 15015,
+        "open_issues": 380,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "AGPL-3.0",
+        "created_at": "2026-01-08T17:26:06Z",
+        "pushed_at": "2026-12-14T15:01:01Z",
+        "html_url": "https://github.com/koala73/worldmonitor"
+      }
+    }
+  ],
+  "validation_calls": 3,
+  "rejected": [
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "hypit-ai/hypit",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "mnfst/awesome-free-llm-apis",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "whitecircle/halo",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "datawhalechina/hello-agents",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "EKKOLearnAI/ekko-studio",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "Tencent/WeKnora",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "TencentCloud/TencentDB-Agent-Memory",
+      "rule": "no_license"
+    }
+  ]
+}
