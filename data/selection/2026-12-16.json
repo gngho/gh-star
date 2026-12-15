@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T19:56:23.860659Z",
+  "primary": {
+    "full_name": "BaaRai/ARTEX",
+    "score": 0.995889,
+    "reason": "score=0.996, Δ1d=+1296(trending), Δ7d=+7399, recency=1.00, topic=1.00",
+    "flags": [],
+    "repo": {
+      "full_name": "BaaRai/ARTEX",
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "stars": 42677,
+      "forks": 15348,
+      "open_issues": 203,
+      "archived": false,
+      "fork": false,
+      "license_spdx": "AGPL-3.0",
+      "created_at": "2026-10-08T21:14:39Z",
+      "pushed_at": "2026-12-15T18:14:06Z",
+      "html_url": "https://github.com/BaaRai/ARTEX"
+    }
+  },
+  "backups": [
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "score": 0.98192,
+      "reason": "score=0.982, Δ1d=+559(snapshot), Δ7d=+1714, recency=1.00, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "alesha-pro/llm.asm",
+        "owner": "alesha-pro",
+        "name": "llm.asm",
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+        "language": "Assembly",
+        "topics": [
+          "assembly",
+          "avx2",
+          "bare-metal",
+          "gpu",
+          "llm",
+          "machine-learning",
+          "nasm",
+          "nvidia",
+          "osdev",
+          "qwen",
+          "rtx3090",
+          "sass",
+          "transformer",
+          "x86-64"
+        ],
+        "stars": 8511,
+        "forks": 1265,
+        "open_issues": 76,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "MIT",
+        "created_at": "2026-11-25T07:28:51Z",
+        "pushed_at": "2026-12-15T17:27:19Z",
+        "html_url": "https://github.com/alesha-pro/llm.asm"
+      }
+    },
+    {
+      "full_name": "OpenMontageInc/OpenMontage",
+      "score": 0.974861,
+      "reason": "score=0.975, Δ1d=+1008(snapshot), Δ7d=+2008, recency=0.91, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "OpenMontageInc/OpenMontage",
+        "owner": "OpenMontageInc",
+        "name": "OpenMontage",
+        "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai",
+          "claude",
+          "copilot",
+          "cursor",
+          "elevenlabs",
+          "ffmpeg",
+          "flux",
+          "image-generation",
+          "open-source",
+          "openai",
+          "python",
+          "remotion",
+          "stable-diffusion",
+          "text-to-speech",
+          "text-to-video",
+          "video-generation",
+          "video-production"
+        ],
+        "stars": 88550,
+        "forks": 12112,
+        "open_issues": 368,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "AGPL-3.0",
+        "created_at": "2026-03-29T15:23:22Z",
+        "pushed_at": "2026-12-15T17:20:17Z",
+        "html_url": "https://github.com/OpenMontageInc/OpenMontage"
+      }
+    }
+  ],
+  "validation_calls": 3,
+  "rejected": [
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "mnfst/awesome-free-llm-apis",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "datawhalechina/hello-agents",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "Tencent/WeKnora",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "jlcodes99/cockpit-tools",
+      "rule": "no_license"
+    }
+  ]
+}
