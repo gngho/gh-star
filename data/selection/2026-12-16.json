@@ -1,10 +1,10 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T19:56:23.860659Z",
+  "generated_at": "2026-12-16T12:00:25.172536Z",
   "primary": {
     "full_name": "BaaRai/ARTEX",
-    "score": 0.995889,
-    "reason": "score=0.996, Δ1d=+1296(trending), Δ7d=+7399, recency=1.00, topic=1.00",
+    "score": 0.992973,
+    "reason": "score=0.993, Δ1d=+1303(trending), Δ7d=+8196, recency=1.00, topic=1.00",
     "flags": [],
     "repo": {
       "full_name": "BaaRai/ARTEX",
@@ -34,22 +34,22 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 42677,
-      "forks": 15348,
-      "open_issues": 203,
+      "stars": 43474,
+      "forks": 15641,
+      "open_issues": 208,
       "archived": false,
       "fork": false,
       "license_spdx": "AGPL-3.0",
       "created_at": "2026-10-08T21:14:39Z",
-      "pushed_at": "2026-12-15T18:14:06Z",
+      "pushed_at": "2026-12-16T03:24:04Z",
       "html_url": "https://github.com/BaaRai/ARTEX"
     }
   },
   "backups": [
     {
       "full_name": "alesha-pro/llm.asm",
-      "score": 0.98192,
-      "reason": "score=0.982, Δ1d=+559(snapshot), Δ7d=+1714, recency=1.00, topic=1.00",
+      "score": 0.980332,
+      "reason": "score=0.980, Δ1d=+695(snapshot), Δ7d=+1850, recency=1.00, topic=1.00",
       "flags": [],
       "repo": {
         "full_name": "alesha-pro/llm.asm",
@@ -73,21 +73,21 @@
           "transformer",
           "x86-64"
         ],
-        "stars": 8511,
-        "forks": 1265,
-        "open_issues": 76,
+        "stars": 8647,
+        "forks": 1293,
+        "open_issues": 80,
         "archived": false,
         "fork": false,
         "license_spdx": "MIT",
         "created_at": "2026-11-25T07:28:51Z",
-        "pushed_at": "2026-12-15T17:27:19Z",
+        "pushed_at": "2026-12-16T11:20:32Z",
         "html_url": "https://github.com/alesha-pro/llm.asm"
       }
     },
     {
       "full_name": "OpenMontageInc/OpenMontage",
-      "score": 0.974861,
-      "reason": "score=0.975, Δ1d=+1008(snapshot), Δ7d=+2008, recency=0.91, topic=1.00",
+      "score": 0.974659,
+      "reason": "score=0.975, Δ1d=+1337(snapshot), Δ7d=+2337, recency=0.91, topic=1.00",
       "flags": [],
       "repo": {
         "full_name": "OpenMontageInc/OpenMontage",
@@ -116,14 +116,14 @@
           "video-generation",
           "video-production"
         ],
-        "stars": 88550,
-        "forks": 12112,
-        "open_issues": 368,
+        "stars": 88879,
+        "forks": 12148,
+        "open_issues": 379,
         "archived": false,
         "fork": false,
         "license_spdx": "AGPL-3.0",
         "created_at": "2026-03-29T15:23:22Z",
-        "pushed_at": "2026-12-15T17:20:17Z",
+        "pushed_at": "2026-12-16T00:43:17Z",
         "html_url": "https://github.com/OpenMontageInc/OpenMontage"
       }
     }
