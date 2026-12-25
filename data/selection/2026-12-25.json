@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T07:14:18.149785Z",
+  "primary": {
+    "full_name": "BaaRai/ARTEX",
+    "score": 0.995436,
+    "reason": "score=0.995, Δ1d=+858(snapshot), Δ7d=+6543, recency=1.00, topic=1.00",
+    "flags": [],
+    "repo": {
+      "full_name": "BaaRai/ARTEX",
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "stars": 51892,
+      "forks": 18721,
+      "open_issues": 282,
+      "archived": false,
+      "fork": false,
+      "license_spdx": "AGPL-3.0",
+      "created_at": "2026-10-08T21:14:39Z",
+      "pushed_at": "2026-12-25T00:11:59Z",
+      "html_url": "https://github.com/BaaRai/ARTEX"
+    }
+  },
+  "backups": [
+    {
+      "full_name": "OpenMontageInc/OpenMontage",
+      "score": 0.95502,
+      "reason": "score=0.955, Δ1d=+196(snapshot), Δ7d=+1565, recency=0.90, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "OpenMontageInc/OpenMontage",
+        "owner": "OpenMontageInc",
+        "name": "OpenMontage",
+        "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai",
+          "claude",
+          "copilot",
+          "cursor",
+          "elevenlabs",
+          "ffmpeg",
+          "flux",
+          "image-generation",
+          "open-source",
+          "openai",
+          "python",
+          "remotion",
+          "stable-diffusion",
+          "text-to-speech",
+          "text-to-video",
+          "video-generation",
+          "video-production"
+        ],
+        "stars": 90928,
+        "forks": 12445,
+        "open_issues": 417,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "AGPL-3.0",
+        "created_at": "2026-03-29T15:23:22Z",
+        "pushed_at": "2026-12-24T17:43:12Z",
+        "html_url": "https://github.com/OpenMontageInc/OpenMontage"
+      }
+    },
+    {
+      "full_name": "JuliusBrussee/caveman",
+      "score": 0.949837,
+      "reason": "score=0.950, Δ1d=+149(snapshot), Δ7d=+1311, recency=0.91, topic=1.00",
+      "flags": [],
+      "repo": {
+        "full_name": "JuliusBrussee/caveman",
+        "owner": "JuliusBrussee",
+        "name": "caveman",
+        "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+        "language": "Go",
+        "topics": [
+          "ai",
+          "anthropic",
+          "caveman",
+          "claude",
+          "claude-code",
+          "llm",
+          "meme",
+          "prompt-engineering",
+          "skill",
+          "tokens"
+        ],
+        "stars": 128644,
+        "forks": 7526,
+        "open_issues": 210,
+        "archived": false,
+        "fork": false,
+        "license_spdx": "Apache-2.0",
+        "created_at": "2026-04-04T10:03:00Z",
+        "pushed_at": "2026-12-23T03:28:39Z",
+        "html_url": "https://github.com/JuliusBrussee/caveman"
+      }
+    }
+  ],
+  "validation_calls": 3,
+  "rejected": [
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "hypit-ai/hypit",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "datawhalechina/hello-agents",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "mnfst/awesome-free-llm-apis",
+      "rule": "excluded_topic"
+    },
+    {
+      "full_name": "Tencent/WeKnora",
+      "rule": "no_license"
+    },
+    {
+      "full_name": "jlcodes99/cockpit-tools",
+      "rule": "no_license"
+    }
+  ]
+}
